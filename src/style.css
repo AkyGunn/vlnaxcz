@@ -141,6 +141,7 @@ a { color: inherit; text-decoration: none; }
 .opening-list dt { color: #706d64; font-size: 13px; }
 .opening-list dd { margin: 0; color: #39372f; font-size: 13px; text-align: right; }
 .holiday-note { margin: 17px 0 0; color: #706d64; font-size: 12px; line-height: 1.6; }
+.opening-promise { max-width: 720px; margin: 36px auto 0; color: #49473f; font-family: 'Playfair Display', Georgia, serif; font-size: clamp(18px, 2.2vw, 24px); line-height: 1.6; text-align: center; }
 
 @media (max-width: 700px) {
   .site-header { padding: 12px 20px 0; }

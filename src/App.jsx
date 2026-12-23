@@ -306,6 +306,7 @@ export default function App() {
               <p className="holiday-note">O státních svátcích máme zavřeno.</p>
             </div>
           </div>
+          <p className="opening-promise">Díky našim špičkovým šicím strojům a zkušenému týmu už nemusíte čekat celé dny.</p>
         </section>
 
         <section className="activities-section" id="cinnosti">
