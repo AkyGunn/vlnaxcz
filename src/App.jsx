@@ -274,7 +274,7 @@ export default function App() {
           </section>
 
           <section className="hero-card hero-right">
-            <p className="hero-caption">Tradiční řemeslo,<br />nadčasový přístup.</p>
+            <p className="hero-caption">Chytré a funkční textilie,<br />nadčasový přístup.</p>
             <div className="image-frame image-frame-right">
               <img src={`${siteBase}image-2.jpeg`} alt="Krejčová šije růžovou látku v ateliéru" />
             </div>
@@ -306,13 +306,13 @@ export default function App() {
               <p className="holiday-note">O státních svátcích máme zavřeno.</p>
             </div>
           </div>
-          <p className="opening-promise">Díky našim špičkovým šicím strojům a zkušenému týmu už nemusíte čekat celé dny.</p>
+          <p className="opening-promise">Díky našemu modernímu strojovému parku a zkušenému týmu už nemusíte čekat celé dny.</p>
         </section>
 
         <section className="activities-section" id="cinnosti">
           <div className="section-heading">
             <span className="section-kicker">VLNAX.CZ · ATELIÉR</span>
-            <h2>Naše studio módního návrhářství a krejčovství</h2>
+            <h2>Náš ateliér módního návrhářství a konfekce</h2>
             <p className="activities-lead">Sdružujeme pod jednou střechou návrhářskou tvorbu na zakázku, konstrukci střihů, šití vzorků i butikovou výrobu.</p>
             <p className="activities-intro">Řídíme celý životní cyklus oděvu – od počátečního konceptu až po finální produkt – včetně návrhu, tvorby střihů, šití a personalizovaných úprav. Mezi naše hlavní oblasti odbornosti patří:</p>
           </div>
